@@ -1,0 +1,11 @@
+sui client ptb \
+    --gas-budget 75000000 \
+    --move-call 0x976bfed9aad68dcc9473b1c4a32b71b137dfd2eab8f97a3e5159cc1def4b07a9::guestbook::create_message '"Hello from PTB!"' \
+    --assign msg \
+    --move-call 0x976bfed9aad68dcc9473b1c4a32b71b137dfd2eab8f97a3e5159cc1def4b07a9::guesbook:post_message 
+
+
+
+
+
+sui client ptb --gas-budget 100000000 --move-call 0x976bfed9aad68dcc9473b1c4a32b71b137dfd2eab8f97a3e5159cc1def4b07a9::guestbook::create_message '"Hello from PTB!"' --assign msg --move-call 0x976bfed9aad68dcc9473b1c4a32b71b137dfd2eab8f97a3e5159cc1def4b07a9::guestbook::post_message @0x1d94154b06332e22707b8774763bf4a9ad23e42f3f84296752f9c1b54d25d117 msg
